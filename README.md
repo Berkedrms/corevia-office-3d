@@ -1,3 +1,22 @@
+<!-- berkedrms:start -->
+# Claw3D Office
+
+**The 3D office view of my Corevia panel, where AI agents work in a shared space.**
+
+Corevia panelindeki 3D ofis görünümü.
+
+| | |
+|---|---|
+| **Maintained here by** | [Berke Durmuş](https://github.com/Berkedrms), Full Stack Developer |
+| **What I use it for** | Seeing what my agents are doing at a glance instead of reading logs. |
+| **Built on** | [Claw3D](https://github.com/iamlukethedev/Claw3D) by Luke The Dev |
+| **License** | MIT, see [LICENSE](LICENSE) |
+
+The original project's documentation follows.
+
+---
+<!-- berkedrms:end -->
+
 # Claw3D
 
 A 3D workspace for AI agents.
