@@ -1,5 +1,5 @@
 <!-- berkedrms:start -->
-# Claw3D Office
+# Corevia Office 3D
 
 **The 3D office view of my Corevia panel, where AI agents work in a shared space.**
 
